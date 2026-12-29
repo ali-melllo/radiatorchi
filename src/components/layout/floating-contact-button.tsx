@@ -31,7 +31,7 @@ export function FloatingContactButton() {
       transition={{ delay: 0.8, duration: 0.35, ease: EASE }}
       whileTap={{ scale: 0.95 }}
       className={cn(
-        "fixed right-4 cursor-pointer shadow-2xl z-40 inline-flex size-14 items-center justify-center gap-2 rounded-full bg-brand px-4 font-semibold text-on-brand shadow-black/30 transition-colors hover:bg-brand-hover sm:right-6 sm:px-5",
+        "fixed left-4 cursor-pointer shadow-2xl z-40 inline-flex size-14 items-center justify-center gap-2 rounded-full bg-brand px-4 font-semibold text-on-brand shadow-black/30 transition-colors hover:bg-brand-hover sm:right-6 sm:px-5",
         aboveStickyBar ? "bottom-44 lg:bottom-6" : "bottom-24 lg:bottom-6",
       )}
     >
